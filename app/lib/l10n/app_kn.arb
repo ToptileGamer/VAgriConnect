@@ -1,0 +1,593 @@
+{
+  "@@locale": "kn",
+  "appName": "VAgriConnect",
+  "appTagline": "ಟ್ರಾಕ್ಟರ್, ಯಂತ್ರಗಳು ಮತ್ತು ಬೇಸಾಯ ಕೆಲಸಗಾರರು, ಕೆಲವೇ ಹಂತಗಳಲ್ಲಿ ಬುಕ್ ಮಾಡಿ",
+  "navHome": "ಮುಖಪುಟ",
+  "navSearch": "ಹುಡುಕು",
+  "navBookings": "ಬುಕಿಂಗ್ಗಳು",
+  "navJobs": "ಕೆಲಸಗಳು",
+  "navListings": "ಪಟ್ಟಿಗಳು",
+  "navProfile": "ಪ್ರೊಫೈಲ್",
+  "navNotifications": "ಸೂಚನೆಗಳು",
+  "language": "ಭಾಷೆ",
+  "languageEn": "English",
+  "languageKn": "ಕನ್ನಡ",
+  "cancel": "ರದ್ದುಮಾಡಿ",
+  "back": "ಹಿಂದೆ",
+  "done": "ಆಗಿದೆ",
+  "retry": "ಪುನಃ ಪ್ರಯತ್ನಿಸಿ",
+  "confirm": "ದೃಢೀಕರಿಸಿ",
+  "close": "ಮುಚ್ಚಿ",
+  "reject": "ನಿರಾಕರಿಸಿ",
+  "accept": "ಒಪ್ಪಿಗೆ",
+  "view": "ನೋಡಿ",
+  "share": "ಹಂಚಿ",
+  "edit": "ಬದಲಿಸಿ",
+  "add": "ಸೇರಿಸಿ",
+  "fullName": "ಪೂರ್ಣ ಹೆಸರು",
+  "phone": "ದೂರವಾಣಿ ಸಂಖ್ಯೆ",
+  "village": "ಗ್ರಾಮ",
+  "distance": "ದೂರ",
+  "ratingLabel": "ರೇಟಿಂಗ್",
+  "optional": "ಐಚ್ಛಿಕ",
+  "loginTitle": "ದೂರವಾಣಿ ಸಂಖ್ಯೆಯಿಂದ ಪ್ರವೇಶಿಸಿ",
+  "loginSubtitle": "ಎಸ್ಎಂಎಸ್ ಮೂಲಕ 6 ಅಂಕಿಯ ಸಂಕೇತ ಕಳುಹಿಸುತ್ತೇವೆ. ಗುಪ್ತಪದ ಅಗತ್ಯವಿಲ್ಲ.",
+  "loginPhoneHint": "10 ಅಂಕಿಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ",
+  "loginVerify": "ಸಂಕೇತ ಕಳುಹಿಸಿ",
+  "loginInvalidPhone": "ಸರಿಯಾದ 10 ಅಂಕಿಯ ಮೊಬೈಲ್ ಸಂಖ್ಯೆ ನಮೂದಿಸಿ.",
+  "otpTitle": "6 ಅಂಕಿಯ ಸಂಕೇತ ನಮೂದಿಸಿ",
+  "otpSubtitle": "{phone} ಗೆ ಎಸ್ಎಂಎಸ್ ಮೂಲಕ ಕಳುಹಿಸಲಾಗಿದೆ.",
+  "@otpSubtitle": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "otpVerify": "ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಮುಂದುವರಿಸಿ",
+  "otpInvalid": "ಎಸ್ಎಂಎಸ್ ನಿಂದ 6 ಅಂಕಿಯ ಸಂಕೇತ ನಮೂದಿಸಿ.",
+  "otpWrong": "ಸಂಕೇತ ಸರಿಯಾಗಿಲ್ಲ. ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಪುನಃ ಪ್ರಯತ್ನಿಸಿ.",
+  "otpDemoNote": "ಡೆಮೊ ಆವೃತ್ತಿ: ಸಂಕೇತ {code}.",
+  "@otpDemoNote": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "otpResendIn": "{seconds} ಸೆಕೆಂಡುಗಳಲ್ಲಿ ಮರು ಕಳುಹಿಸಿ",
+  "@otpResendIn": {
+    "placeholders": {
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "otpResend": "ಮರು ಕಳುಹಿಸಿ",
+  "rolePrompt": "ನೀವು ಹೊಸಬರು. ನಿಮ್ಮ ಕೆಲಸ ಏನು?",
+  "roleFarmerTitle": "ನನಗೆ ಕೆಲಸ ಬೇಕು",
+  "roleFarmerDesc": "ಟ್ರಾಕ್ಟರ್, ಯಂತ್ರಗಳು ಅಥವಾ ಬೇಸಾಯ ಕೆಲಸಗಾರರನ್ನು ಬುಕ್ ಮಾಡಿ.",
+  "roleProviderTitle": "ನಾನು ಕೆಲಸ ನೀಡುತ್ತೇನೆ",
+  "roleProviderDesc": "ನನ್ನ ಯಂತ್ರ ಅಥವಾ ಕೆಲಸಗಾರ ತಂಡವನ್ನು ಪಟ್ಟಿ ಮಾಡಿ ಕೆಲಸ ಪಡೆ.",
+  "roleFarmer": "ರೈತ",
+  "roleProvider": "ಒದಗಿಸುವವರು",
+  "farmerNameTitle": "ಪ್ರೊಫೈಲ್ ತಯಾರಿಸಿ",
+  "farmerVillageHint": "ಗ್ರಾಮ ಅಥವಾ ತಾಲೂಕು",
+  "farmSection": "ನಿಮ್ಮ ಜಮೀನುಗಳು",
+  "farmAdd": "ಜಮೀನು ಸೇರಿಸಿ",
+  "farmName": "ಜಮೀನಿನ ಹೆಸರು",
+  "farmAcreage": "ಪ್ರಮಾಣ",
+  "farmAcreageSuffix": "ಎಕರೆ",
+  "farmPinNote": "ನಕ್ಷೆಯಲ್ಲಿ ಜಮೀನಿನ ಪಿನ್ ಮುಂದಿನ ಹಂತದಲ್ಲಿ ಬರುತ್ತದೆ. ಈಗ ಗ್ರಾಮ ಮತ್ತು ಪ್ರಮಾಣ ನಮೂದಿಸಿ.",
+  "farmEdit": "ಜಮೀನು ಬದಲಿಸಿ",
+  "farmSave": "ಜಮೀನು ಉಳಿಸಿ",
+  "farmRemoveConfirm": "ಈ ಜಮೀನನ್ನು ತೆಗೆದು ಹಾಕಬೇಕೆ? ಇದರ ಬುಕಿಂಗ್ಗಳು ಇತಿಹಾಸದಲ್ಲಿ ಉಳಿಯುತ್ತವೆ.",
+  "provideNameTitle": "ಒದಗಿಸುವವರ ಪ್ರೊಫೈಲ್ ತಯಾರಿಸಿ",
+  "setupFinish": "VAgriConnect ಬಳಸಲು ಆರಂಭಿಸಿ",
+  "homeGreeting": "ನಮಸ್ಕಾರ {name}",
+  "@homeGreeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeSearchHint": "ಯಾವ ಕೆಲಸ ಬೇಕು? ಟ್ರಾಕ್ಟರ್, ಸಿಂಪರಣೆ, ಕೆಲಸಗಾರರು...",
+  "homeCategories": "ಸೇವೆಗಳು",
+  "homeActiveBookings": "ಚಾಲ್ತಿಯಲ್ಲಿರುವ ಬುಕಿಂಗ್ಗಳು",
+  "homeNoActiveBookings": "ಈಗ ಚಾಲ್ತಿಯಲ್ಲಿ ಬುಕಿಂಗ್ ಇಲ್ಲ.",
+  "homeViewAll": "ಎಲ್ಲವನ್ನೂ ನೋಡಿ",
+  "homePilotNote": "ಪ್ರಾಯೋಗಿಕ ಜಿಲ್ಲೆ: ತುಮಕೂರು, ಕರ್ನಾಟಕ.",
+  "catPloughing": "ಉಳುಮೆ",
+  "catTillage": "ಆಳ ಉಳುಮೆ",
+  "catHarvesting": "ಕೊಯ್ಲು",
+  "catSpraying": "ಸಿಂಪರಣೆ",
+  "catTransport": "ಸಾಗಾಣಿಕೆ",
+  "catLabour": "ಕೆಲಸಗಾರರು",
+  "catSowing": "ಬಿತ್ತನೆ",
+  "catIrrigation": "ನೀರಾವರಿ",
+  "filterTitle": "ಫಿಲ್ಟರ್",
+  "filterType": "ಬಗೆ",
+  "typeMachinery": "ಯಂತ್ರ",
+  "typeLabour": "ಕೆಲಸಗಾರರು",
+  "filterMaxPrice": "ಗರಿಷ್ಠ ದರ",
+  "filterMaxDistance": "ವ್ಯಾಪ್ತಿ",
+  "filterMinRating": "ಕನಿಷ್ಠ ರೇಟಿಂಗ್",
+  "filterAny": "ಯಾವುದೇ",
+  "filterApply": "ಫಿಲ್ಟರ್ ಅನ್ವಯ",
+  "filterReset": "ಮರುಹೊಂದಿಸಿ",
+  "searchDate": "ದಿನಾಂಕ",
+  "searchResultsFor": "ಫಲಿತಾಂಶಗಳು",
+  "searchNoResults": "ಹೊಂದಾಣಿಕೆ ಇಲ್ಲ. ಫಿಲ್ಟರ್ ಅಥವಾ ದಿನಾಂಕ ಬದಲಿಸಿ.",
+  "resultsCount": "{village} ಹತ್ತಿರ {operation} ಗೆ {count} ಒದಗಿಸುವವರು",
+  "@resultsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "operation": {
+        "type": "String"
+      },
+      "village": {
+        "type": "String"
+      }
+    }
+  },
+  "sortRecommended": "ಶಿಫಾರಸಿನ ಕ್ರಮ",
+  "sortCheapest": "ಕಡಿಮೆ ದರ",
+  "sortNearest": "ಹತ್ತಿರದವರು",
+  "rankDistance": "{km} ಕಿ.ಮೀ ದೂರ",
+  "@rankDistance": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "rankReasonCheap": "ಸರಾಸರಿಗಿಂತ {pct} ಕಡಿಮೆ ದರ",
+  "@rankReasonCheap": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "rankReasonRate": "{rating} ರೇಟಿಂಗ್",
+  "@rankReasonRate": {
+    "placeholders": {
+      "rating": {
+        "type": "String"
+      }
+    }
+  },
+  "rankReasonClose": "ನಿಮ್ಮ ಜಮೀನಿಗೆ ಬಹಳ ಹತ್ತಿರ",
+  "rankReasonJobs": "{count} ಕೆಲಸಗಳು ಪೂರ್ಣ",
+  "@rankReasonJobs": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "badgeNew": "ಹೊಸದು",
+  "badgeVerified": "ದೃಢೀಕೃತ",
+  "badgeHigherThanUsual": "ಸಾಮಾನ್ಯಕ್ಕಿಂತ ಹೆಚ್ಚು",
+  "recommended": "ಶಿಫಾರಸು",
+  "listingRatePerHour": "ಗಂಟೆಗೆ {rate}",
+  "@listingRatePerHour": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "listingRatePerAcre": "ಎಕರೆಗೆ {rate}",
+  "@listingRatePerAcre": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "listingRatePerDay": "ದಿನಕ್ಕೆ {rate}",
+  "@listingRatePerDay": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "listingOperatorIncluded": "ಚಾಲಕ ಸೇರಿದೆ",
+  "listingOperatorExcluded": "ಚಾಲಕ ಸೇರಿಲ್ಲ",
+  "listingFuelIncluded": "ಇಂಧನ ಸೇರಿದೆ",
+  "listingFuelExcluded": "ಇಂಧನ ಸೇರಿಲ್ಲ",
+  "listingWorkers": "{count} ಕೆಲಸಗಾರರು",
+  "@listingWorkers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "listingUnavailableDate": "ಈ ದಿನ ಲಭ್ಯವಿಲ್ಲ",
+  "listingOutOfRadius": "ನಿಮ್ಮ ಜಮೀನು {km} ಕಿ.ಮೀ ದೂರದಲ್ಲಿದೆ. ಈ ಒದಗಿಸುವವರ ವ್ಯಾಪ್ತಿ {radius} ಕಿ.ಮೀ.",
+  "@listingOutOfRadius": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      },
+      "radius": {
+        "type": "int"
+      }
+    }
+  },
+  "listingAbout": "ವಿವರಗಳು",
+  "listingProvider": "ಒದಗಿಸುವವರು",
+  "listingReviews": "ವಿಮರ್ಶೆಗಳು",
+  "listingNoReviews": "ಇನ್ನೂ ವಿಮರ್ಶೆ ಇಲ್ಲ. ರೈತರು ಕೆಲಸ ದೃಢೀಕರಿಸಿದ ಮೇಲೆ ಇಲ್ಲಿ ಕಾಣುತ್ತದೆ.",
+  "listingEstimate": "ಅಂದಾಜು ವೆಚ್ಚ",
+  "listingBook": "ಬುಕ್ ಮಾಡಿ",
+  "jobDetails": "ಕೆಲಸದ ವಿವರ",
+  "detailModel": "ಮಾದರಿ",
+  "detailSkills": "ಕೌಶಲಗಳು",
+  "detailServiceArea": "ಸೇವಾ ವ್ಯಾಪ್ತಿ: {radius} ಕಿ.ಮೀ",
+  "@detailServiceArea": {
+    "placeholders": {
+      "radius": {
+        "type": "int"
+      }
+    }
+  },
+  "detailBase": "ಮೂಲ ಸ್ಥಳ: {village}",
+  "@detailBase": {
+    "placeholders": {
+      "village": {
+        "type": "String"
+      }
+    }
+  },
+  "verifiedBooking": "ದೃಢೀಕೃತ ಬುಕಿಂಗ್",
+  "estimateTitle": "ವೆಚ್ಚದ ಅಂದಾಜು",
+  "estimateBase": "ಮೂಲ ದರ ({qty} x {rate})",
+  "@estimateBase": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      },
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "estimateTravel": "ಪ್ರಯಾಣ ವೆಚ್ಚ ({km} ಕಿ.ಮೀ x {rate})",
+  "@estimateTravel": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      },
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "estimateOperator": "ಚಾಲಕ ವೆಚ್ಚ",
+  "estimateFuel": "ಇಂಧನ ವೆಚ್ಚ",
+  "estimatePlatform": "ವೇದಿಕೆ ಶುಲ್ಕ",
+  "estimateRange": "{min} ರಿಂದ {max}",
+  "@estimateRange": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "estimateRangeNote": "ಅಂತಿಮ ಮೊತ್ತ ಬಯಲು ಪರಿಸ್ಥಿತಿ ಆಧರಿಸಿದೆ. ವ್ಯಾಪ್ತಿ ಇಬ್ಬದಿಯೂ 10 ಪ್ರತಿಶತ.",
+  "estimateTypical": "{operation} ಗೆ ಸಾಮಾನ್ಯ ಸ್ಥಳೀಯ ದರ: {min} ರಿಂದ {max}",
+  "@estimateTypical": {
+    "placeholders": {
+      "operation": {
+        "type": "String"
+      },
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "bookingDate": "ಕೆಲಸದ ದಿನಾಂಕ",
+  "bookingStartTime": "ಆರಂಭ ಸಮಯ",
+  "bookingAcreage": "ಕೆಲಸದ ಪ್ರಮಾಣ",
+  "bookingDuration": "ಅವಧಿ",
+  "bookingDays": "ದಿನಗಳು",
+  "bookingHours": "ಗಂಟೆಗಳು",
+  "bookingWorkersNeeded": "ಬೇಕಾದ ಕೆಲಸಗಾರರು",
+  "bookingOperation": "ಕೆಲಸದ ಬಗೆ",
+  "bookingSelectFarm": "ಜಮೀನು ಆಯ್ಕೆ",
+  "bookingNoFarm": "ಮೊದಲು ಜಮೀನು ಸೇರಿಸಿ, ನಂತರ ಸೇವೆ ಬುಕ್ ಮಾಡಿ.",
+  "bookingAddFarm": "ಜಮೀನು ಸೇರಿಸಿ",
+  "bookingContinue": "ಪಾವತಿಗೆ ಮುಂದುವರಿಸಿ",
+  "weatherTitle": "{date} ರ ಹವಾಮಾನ",
+  "@weatherTitle": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "weatherOk": "{operation} ಗೆ ಪರಿಸ್ಥಿತಿ ಸೂಕ್ತವಾಗಿ ಕಾಣುತ್ತದೆ. ಈ ದಿನ ಬುಕ್ ಮಾಡಬಹುದು.",
+  "@weatherOk": {
+    "placeholders": {
+      "operation": {
+        "type": "String"
+      }
+    }
+  },
+  "weatherWarn": "ಈ ದಿನ {operation} ಗೆ ಹವಾಮಾನ ಸೂಕ್ತವಾಗಿರದಿರಬಹುದು.",
+  "@weatherWarn": {
+    "placeholders": {
+      "operation": {
+        "type": "String"
+      }
+    }
+  },
+  "weatherRain": "ಮಳೆ ಸಂಭವ {pct} ಪ್ರತಿಶತ",
+  "@weatherRain": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      }
+    }
+  },
+  "weatherWind": "ಗಾಳಿ {kmh} ಕಿ.ಮೀ/ಗಂ",
+  "@weatherWind": {
+    "placeholders": {
+      "kmh": {
+        "type": "String"
+      }
+    }
+  },
+  "weatherRainMm": "ಮಳೆ {mm} ಮಿ.ಮೀ",
+  "@weatherRainMm": {
+    "placeholders": {
+      "mm": {
+        "type": "String"
+      }
+    }
+  },
+  "weatherAltDates": "ಸೂಕ್ತ ಪರ್ಯಾಯ ದಿನಗಳು",
+  "weatherAdviceNote": "ಸಲಹೆ ಮಾತ್ರ. ಇದು ಪ್ರಾಯೋಗಿಕ ನಿಯಮಗಳ ಆಧಾರ. ಅಂತಿಮ ನಿರ್ಧಾರ ನಿಮ್ಮದು.",
+  "weatherSource": "ಮುನ್ಸೂಚನೆ: Open-Meteo. ನಿಯಮಗಳು: ಪ್ರಾಯೋಗಿಕ ಪೂರ್ವನಿಯೋಜಿತ.",
+  "weatherUnavailable": "ಮುನ್ಸೂಚನೆ ಈಗ ಲಭ್ಯವಿಲ್ಲ. ನಿಮಗೆ ಇಷ್ಟವಾದ ದಿನ ಆರಿಸಿ; ನಿಯಮದಂತೆ ರದ್ದು ಮಾಡಲು ಆಗುತ್ತದ್ದೆ.",
+  "paymentTitle": "UPI ಮೂಲಕ ಪಾವತಿ",
+  "paymentAmount": "ಪಾವತಿಸಬೇಕಾದ ಮೊತ್ತ",
+  "paymentUpiSheet": "UPI ಆ್ಯಪ್ ಆಯ್ಕೆ (ಪರೀಕ್ಷಾ ಮೋಡ)",
+  "paymentGPay": "Google Pay",
+  "paymentPhonePe": "PhonePe",
+  "paymentAnyUpi": "ಯಾವುದೇ UPI ಆ್ಯಪ್",
+  "paymentTestNote": "ಪರೀಕ್ಷಾ ಮೋಡ. ನಿಜವಾದ ಹಣ ವರ್ಗಾವಣೆ ಇಲ್ಲ. ವಿಫಲ ಪಾವತಿ ಬುಕಿಂಗ್ ಅನ್ನು ಅಪಾವತಿತವಾಗಿ ಬಿಡುತ್ತದೆ, ಪುನಃ ಪ್ರಯತ್ನಿಸಬಹುದು.",
+  "paymentPayNow": "{amount} ಪಾವತಿಸಿ",
+  "@paymentPayNow": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "waitingPayment": "ಪಾವತಿ ಫಲಿತಾಂಶ ಕಾಯುತ್ತಿದೆ...",
+  "simulateFailure": "ಪಾವತಿ ವಿಫಲ ಎಂದು ಗುರುತಿಸಿ (ಡೆಮೊ ಉದ್ದೇಶ)",
+  "paymentSuccess": "ಪಾವತಿ ಆಗಿದೆ",
+  "paymentFailed": "ಪಾವತಿ ವಿಫಲ ಅಥವಾ ರದ್ದು",
+  "paymentFailedDesc": "ಬುಕಿಂಗ್ ಈಗಲೂ ಅಪಾವತಿತ ಮತ್ತು ದೃಢೀಕೃತವಲ್ಲ. ಈಗ ಪಾವತಿ ಮರು ಪ್ರಯತ್ನಿಸಬಹುದು.",
+  "paymentSuccessDesc": "ಪರೀಕ್ಷಾ ಗೇಟ್‌ವೇ ದಾಖಲೆಯ ವಿರುದ್ಧ ದೃಢೀಕೃತ. ವಿನಂತಿ ಈಗ ಒದಗಿಸುವವರ ಬಳಿ ಇದೆ.",
+  "receiptTitle": "ರಶೀದಿ",
+  "receiptBookingId": "ಬುಕಿಂಗ್",
+  "receiptTxnId": "ವಹಿವಾಟು",
+  "receiptStatus": "ಸ್ಥಿತಿ",
+  "receiptPaymentTime": "ಪಾವತಿ ಸಮಯ",
+  "bookingsTitle": "ನನ್ನ ಬುಕಿಂಗ್ಗಳು",
+  "bookingsEmpty": "ಇನ್ನೂ ಬುಕಿಂಗ್ ಇಲ್ಲ. ಸೇವೆ ಹುಡುಕಿ ಮತ್ತು ಮೊದಲ ಬುಕಿಂಗ್ ಮಾಡಿ.",
+  "bookingsUpcoming": "ಮುಂಬರುವವು",
+  "bookingsHistory": "ಇತಿಹಾಸ",
+  "statePendingPayment": "ಪಾವತಿ ಬಾಕಿ",
+  "stateAwaitingProvider": "ಒದಗಿಸುವವರ ಪ್ರತಿಕ್ರಿಯೆ ಬಾಕಿ",
+  "stateAccepted": "ಒಪ್ಪಿಗೆ ನೀಡಿದ್ದಾರೆ",
+  "stateInProgress": "ಕೆಲಸ ಚಾಲ್ತಿಯಲ್ಲಿದೆ",
+  "stateCompleted": "ಪೂರ್ಣಗೊಂಡಿದೆ",
+  "stateRejected": "ನಿರಾಕರಿಸಿದ್ದಾರೆ",
+  "stateCancelled": "ರದ್ದಾಗಿದೆ",
+  "stateExpired": "ಅವಧಿ ಮುಗಿದಿದೆ",
+  "stateDisputed": "ವಿವಾದದಲ್ಲಿದೆ",
+  "stateCreated": "ಆರ್ಡರ್ ರಚನೆಯಾಗಿದೆ",
+  "statePaymentSuccess": "ಪಾವತಿ ದೃಢೀಕೃತ",
+  "statePaymentFailed": "ಪಾವತಿ ವಿಫಲ",
+  "stateRefunded": "ಮರುಪಾವತಿ ಆಗಿದೆ",
+  "stateRefundPending": "ಮರುಪಾವತಿ ಪ್ರಕ್ರಿಯೆಯಲ್ಲಿದೆ",
+  "bookingDetailTitle": "ಬುಕಿಂಗ್ ವಿವರ",
+  "bookingSchedule": "ವೇಳಾಪಟ್ಟಿ",
+  "bookingFarm": "ಜಮೀನು",
+  "bookingProvider": "ಒದಗಿಸುವವರು",
+  "bookingTotal": "ಒಟ್ಟು ಪಾವತಿ",
+  "bookingPayPending": "ಪಾವತಿ ಪೂರ್ಣಗೊಳಿಸಿ",
+  "bookingCancel": "ಬುಕಿಂಗ್ ರದ್ದು",
+  "bookingCancelConfirm": "ಈ ಬುಕಿಂಗ್ ರದ್ದುಮಾಡಬೇಕೆ? ಮರುಪಾವತಿ ಸಮಯ ಆಧರಿಸಿದೆ: ಒಪ್ಪಿಗೆ ಮೊದಲು ಪೂರ್ಣ, ಒಂದು ದಿನ ಮೊದಲೇ ಆದರೆ 80 ಪ್ರತಿಶತ, ಒಳಗೆ ಒಂದು ದಿನ ಆದರೆ 50 ಪ್ರತಿಶತ.",
+  "bookingCancelledRefund": "{amount} ಮರುಪಾವತಿ ದಾಖಲಾಗುತ್ತದೆ.",
+  "@bookingCancelledRefund": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "timelineTitle": "ಪ್ರಗತಿ",
+  "confirmCompletion": "ಕೆಲಸ ಪೂರ್ಣ ದೃಢೀಕರಿಸಿ",
+  "rateTitle": "ಸೇವೆಗೆ ರೇಟಿಂಗ್ ನೀಡಿ",
+  "rateQuestion": "{provider} ರ ಕೆಲಸ ಹೇಗಿತ್ತು?",
+  "@rateQuestion": {
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "rateCommentHint": "ಕೆಲಸ ಹೇಗಿತ್ತು ಎಂದು ಬರೆಯಿರಿ (ಐಚ್ಛಿಕ)",
+  "rateSubmit": "ರೇಟಿಂಗ್ ಸಲ್ಲಿಸಿ",
+  "rateOnceNote": "ಪ್ರತಿ ಪೂರ್ಣ ಬುಕಿಂಗ್ ಗೆ ಒಮ್ಮೆ ಮಾತ್ರ ರೇಟಿಂಗ್.",
+  "providerResponseTime": "12 ಗಂಟೆಗಳಲ್ಲಿ ಪ್ರತಿಕ್ರಿಯೆ. ಅವಧಿ ಮೀರಿದರೆ ವಿನಂತಿ ಸ್ವಯಂ ಮುಕ್ತಾಯ.",
+  "providerDashboard": "ಒದಗಿಸುವವರ ಮುಖಪುಟ",
+  "providerRequests": "ವಿನಂತಿಗಳು",
+  "providerScheduleEmpty": "ಮುಂಬರುವ ಕೆಲಸ ಇಲ್ಲ. ಪಟ್ಟಿಯ ಲಭ್ಯತೆ ನಿಮ್ಮ ನಿಯಂತ್ರಣದಲ್ಲಿದೆ.",
+  "providerSchedule": "ವೇಳಾಪಟ್ಟಿ",
+  "providerEarnings": "ಗಳಿಕೆ",
+  "providerEarningsSettled": "ವಸೂಲಿ ಆಗಿದೆ (ಅನುಕರಣೆ)",
+  "providerEarningsPending": "ವಸೂಲಿ ಬಾಕಿ",
+  "providerJobsDone": "ಪೂರ್ಣ ಕೆಲಸಗಳು",
+  "providerAvgRating": "ಸರಾಸರಿ ರೇಟಿಂಗ್",
+  "providerListingSection": "ನಿಮ್ಮ ಪಟ್ಟಿಗಳು",
+  "providerNoListings": "ಇನ್ನೂ ಪಟ್ಟಿ ಇಲ್ಲ. ಯಂತ್ರ ಅಥವಾ ಕೆಲಸಗಾರರನ್ನು ಸೇರಿಸಿ, ವಿನಂತಿಗಳು ಬರಲು ಆರಂಭವಾಗುತ್ತದೆ.",
+  "listingCreate": "ಪಟ್ಟಿ ಸೇರಿಸಿ",
+  "listingEdit": "ಪಟ್ಟಿ ಬದಲಿಸಿ",
+  "listingType": "ಪಟ್ಟಿಯ ಬಗೆ",
+  "listingCategory": "ವರ್ಗ",
+  "listingTitle": "ಶೀರ್ಷಿಕೆ",
+  "listingTitleHint": "ಉದಾಹರಣೆ: ಜಾನ್ ಡಿಯರ್ 5310 ಮತ್ತು ರೊಟಾವೇಟರ್",
+  "listingRate": "ದರ",
+  "listingRateUnit": "ದರದ ಘಟಕ",
+  "unitHour": "ಗಂಟೆಗೆ",
+  "unitAcre": "ಎಕರೆಗೆ",
+  "unitDay": "ದಿನಕ್ಕೆ",
+  "listingOperator": "ಚಾಲಕ ಸೇರಿದೆಯಾ?",
+  "listingFuel": "ಇಂಧನ ಸೇರಿದೆಯಾ?",
+  "listingWorkersCount": "ಕೆಲಸಗಾರರ ಸಂಖ್ಯೆ",
+  "listingSkill": "ಕೌಶಲಗಳು",
+  "listingSkillHint": "ಉದಾ: ಕಳೆ ತೆಗೆಯುವುದು, ಕೊಯ್ಲು, ನಾಟಿ",
+  "listingTravelPerKm": "ಕಿ.ಮೀ ಗೆ ಪ್ರಯಾಣ ವೆಚ್ಚ",
+  "listingServiceRadius": "ಸೇವಾ ವ್ಯಾಪ್ತಿ ಕಿ.ಮೀ ನಲ್ಲಿ",
+  "listingActive": "ಸಕ್ರಿಯ",
+  "listingPaused": "ನಿಲ್ಲಿಸಿದ",
+  "listingAvailability": "ಲಭ್ಯತೆ",
+  "availabilityNote": "ದಿನಾಂಕ ಒತ್ತಿ ನಿರ್ಬಂಧಿಸಿ. ಬುಕ್ ಆದ ದಿನಗಳನ್ನು ವ್ಯವಸ್ಥೆ ಸೂಚಿಸುತ್ತದೆ.",
+  "listingSave": "ಪಟ್ಟಿ ಉಳಿಸಿ",
+  "requestFrom": "{name} ರ ವಿನಂತಿ",
+  "@requestFrom": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "requestAccept": "ಕೆಲಸ ಒಪ್ಪಿ",
+  "requestReject": "ನಿರಾಕರಿಸಿ",
+  "markDone": "ಕೆಲಸ ಮುಗಿದು ಗುರುತಿಸಿ",
+  "requestDeadline": "ಈ ಸಮಯದೊಳಗೆ ಪ್ರತಿಕ್ರಿಯೆ ನಿರೀಕ್ಷಿಸಲಾಗಿದೆ: {time}. 12 ಗಂಟೆಗಳ ನಂತರ ವಿನಂತಿ ಸ್ವಯಂ ಮುಕ್ತಾಯಗೊಳ್ಳುತ್ತದೆ.",
+  "@requestDeadline": {"placeholders": {"time": {"type": "String"}}},
+  "providerWaitingConfirm": "ರೈತರು ಕೆಲಸದ ಪೂರ್ಣತೆಯನ್ನು ದೃಢೀಕರಿಸುವವರೆಗೆ ನಿರೀಕ್ಷಿಸಿ. ಆ ನಂತರ ಆದಾಯ ಖರಾರಾಗುತ್ತದೆ.",
+  "requestRejectConfirm": "ಈ ವಿನಂತಿಯನ್ನು ನಿರಾಕರಿಸಬೇಕೇ? ರೈತರು ಪಾವತಿಸಿದ ಹಣ ಸಂಪೂರ್ಣವಾಗಿ ಹಿಂತಿರುಗಿಸಲಾಗುತ್ತದೆ.",
+  "requestDeclinedByProvider": "ಪೂರೈಕೆದಾರರಿಂದ ನಿರಾಕರಿಸಲಾಗಿದೆ",
+  "notifTitle": "ಸೂಚನೆಗಳು",
+  "notifEmpty": "ಇನ್ನೂ ಇಲ್ಲ. ಬುಕಿಂಗ್ ಮತ್ತು ಪಾವತಿ ಘಟನೆಗಳು ಇಲ್ಲಿ ಕಾಣುತ್ತವೆ.",
+  "notifNewRequest": "ಹೊಸ ವಿನಂತಿ: {title}",
+  "@notifNewRequest": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifAccepted": "ಬುಕಿಂಗ್ ಒಪ್ಪಿದ್ದಾರೆ: {title}",
+  "@notifAccepted": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifRejected": "ಬುಕಿಂಗ್ ನಿರಾಕರಿಸಿದ್ದಾರೆ: {title}",
+  "@notifRejected": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifPaymentSuccess": "{title} ಗೆ ಪಾವತಿ ದೃಢೀಕೃತ",
+  "@notifPaymentSuccess": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifPaymentFailed": "{title} ಗೆ ಪಾವತಿ ವಿಫಲ",
+  "@notifPaymentFailed": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifRefund": "{title} ಗೆ ಮರುಪಾವತಿ ದಾಖಲಾಗಿದೆ",
+  "@notifRefund": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "notifCompleted": "ಮುಗಿದಿದೆ ಗುರುತಿಸಿದ್ದಾರೆ: {title}",
+  "@notifCompleted": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "profileTitle": "ಪ್ರೊಫೈಲ್",
+  "profileLogout": "ನಿರ್ಗಮಿಸಿ",
+  "logoutConfirm": "ಈ ಸಾಧನದಿಂದ VAgriConnect ನಿರ್ಗಮಿಸಬೇಕೆ?",
+  "profileLanguage": "ಆ್ಯಪ್ ಭಾಷೆ",
+  "profileLegal": "ಕಾನೂನು",
+  "profilePrivacy": "ಗೋಪ್ಯತಾ ನೀತಿ",
+  "profileTerms": "ನಿಯಮಗಳು ಮತ್ತು ಷರತ್ತುಗಳು",
+  "profileVersion": "ಆವೃತ್ತಿ 0.1.0, MVP ಫ್ರಂಟ್‌ಎಂಡ್",
+  "privacyTitle": "ಗೋಪ್ಯತಾ ನೀತಿ",
+  "termsTitle": "ನಿಯಮಗಳು ಮತ್ತು ಷರತ್ತುಗಳು",
+  "errGeneric": "ಏನೋ ತೊಂದರೆ ಆಯಿತು. ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+  "errNetwork": "ಜಾಲ ದೋಷ. ಸಂಪರ್ಕ ಪರಿಶೀಲಿಸಿ ಮತ್ತು ಮರು ಪ್ರಯತ್ನಿಸಿ.",
+  "errOfflineWeather": "ನೇರ ಮಾಹಿತಿ ಬದಲಿಗೆ ಪ್ರಾಯೋಗಿಕ ಮಾದರಿ ಮುನ್ಸೂಚನೆ ತೋರಿಸಲಾಗಿದೆ.",
+  "continueLabel": "ಮುಂದುವರಿಸಿ",
+  "nextLabel": "ಮುಂದೆ",
+  "deleteLabel": "ಅಳಿಸಿ",
+  "saveLabel": "ಉಳಿಸಿ",
+  "notifMarkAllRead": "ಎಲ್ಲವನ್ನೂ ಓದಿದಂತೆ ಗುರುತಿಸಿ",
+  "privacyCollectTitle": "ಈ ಅಪ್ಲಿಕೇಶನ್ ಏನನ್ನು ಸಂಗ್ರಹಿಸುತ್ತದೆ",
+  "privacyCollectBody": "VAgriConnect ತುಮಕೂರು ಜಿಲ್ಲೆಯ ಪ್ರಾಜೆಕ್ಟ್ ಅಪ್ಲಿಕೇಶನ್. ಈ ಆವೃತ್ತಿಯಲ್ಲಿ ನಿಮ್ಮ ಹೆಸರು, ದೂರವಾಣಿ ಸಂಖ್ಯೆ, ಪಾತ್ರ, ಭಾಷಾ ಆದ್ಯತೆ, ಜಮೀನಿನ ವಿವರಗಳು, ಬುಕಿಂಗ್‌ಗಳು, ಪಾವತಿ ದಾಖಲೆಗಳು ಮತ್ತು ಸೇವಾ ಪಟ್ಟಿಗಳು ಈ ಸಾಧನದಲ್ಲಿ ಮಾತ್ರ ಸಂಗ್ರಹವಾಗುತ್ತವೆ. ಯಾವುದೇ ಮಾಹಿತಿ ಸರ್ವರ್‌ಗೆ ಕಳುಹಿಸಿದ ಅಗತ್ಯವಿಲ್ಲ, ಕಳುಹಿಸಲಾಗುವುದಿಲ್ಲ.",
+  "privacyPaymentsTitle": "ಬುಕಿಂಗ್ ಮತ್ತು ಪಾವತಿ",
+  "privacyPaymentsBody": "ನೀವು ರಚಿಸಿದ ಬುಕಿಂಗ್‌ಗಳು ಅಪ್ಲಿಕೇಶನ್‌ನಲ್ಲೇ ಉಳಿಯುತ್ತವೆ. ಪಾವತಿ ಹಂತವು ಪರೀಕ್ಷಾ ಗೇಟ್‌ವೇಯ ಅನುಕರಣೆ: ನಿಜವಾದ ಹಣ ಚಲಿಸುವುದಿಲ್ಲ, ಬ್ಯಾಂಕ್ ಅಥವಾ UPI ಖಾತೆಯನ್ನು ಓದಲಾಗುವುದಿಲ್ಲ, ಪಾವತಿ ಮಾಹಿತಿ ಸಂಗ್ರಹಿಸಲಾಗುವುದಿಲ್ಲ.",
+  "privacyWeatherTitle": "ಹವಾಮಾನ ಮಾಹಿತಿ",
+  "privacyWeatherBody": "ಕೆಲಸದ ದಿನದ ಸಲಹಾ ಕಾರ್ಡ್ ನಿಮ್ಮ ಜಮೀನಿನ ಸ್ಥಳಕ್ಕಾಗಿ Open-Meteo ಎಂಬ ಸಾರ್ವಜನಿಕ ಹವಾಮಾನ ಸೇವೆಯಿಂದ ಮುನ್ನೋಟ ಪಡೆಯುತ್ತದೆ. ವಿನಂತಿಯಲ್ಲಿ ಸುಮಾರು ಗ್ರಾಮದ ನಿರ್ದೇಶಾಂಕಗಳು ಮಾತ್ರ ಇರುತ್ತವೆ. ನೆಟ್‌ವರ್ಕ್ ಲಭಿಸದಿದ್ದಾಗ ಸ್ಪಷ್ಟವಾಗಿ ಗುರುತಿಸಿದ ಮಾದರಿ ಮುನ್ನೋಟವನ್ನು ತೋರಿಸಲಾಗುತ್ತದೆ.",
+  "privacyPermissionsTitle": "ಅನುಮತಿಗಳು",
+  "privacyPermissionsBody": "ಪ್ರಾಜೆಕ್ಟ್ ಆವೃತ್ತಿಯಲ್ಲಿ ಸಾಧನದ ಅನುಮತಿಗಳ ಅಗತ್ಯವಿಲ್ಲ. ಮುಂದಿನ ಆವೃತ್ತಿಯಲ್ಲಿ ಜಮೀನನ್ನು ಗ್ರಾಮದ ಹತ್ತಿರ ನಕ್ಷೆಯಲ್ಲಿ ಅಳವಡಿಸಲು ಸ್ಥಳ ಅನುಮತಿ ಮತ್ತು ಬುಕಿಂಗ್ ನವೀಕರಣೆಗಳಿಗಾಗಿ ಅಧಿಸೂಚನೆ ಅನುಮತಿ ಕೇಳಬಹುದು. ಬಳಸುವ ಮೊದಲೇ ಒಪ್ಪಿಗೆ ಕೇಳಲಾಗುತ್ತದೆ.",
+  "privacyDeleteTitle": "ಅಳಿಸುವಿಕೆ ಮತ್ತು ಸೈನ್ ಔಟ್",
+  "privacyDeleteBody": "ಸೈನ್ ಔಟ್ ಮಾಡಿದರೂ ಮಾಹಿತಿ ಸಾಧನದಲ್ಲೇ ಉಳಿಯುತ್ತದೆ; ಹಿಂತಿರುಗಿ ಬಂದಾಗ ಪುನಃ ಟೈಪ್ ಮಾಡಬೇಕಾಗಿಲ್ಲ. ಅಪ್ಲಿಕೇಶನ್ ಸಂಗ್ರಹವನ್ನು ಅಳಿಸಿದರೆ ಎಲ್ಲ ದಾಖಲೆಗಳು ಸಾಧನದಿಂದ ಕಳೆದುಹೋಗುತ್ತವೆ. ಜಮೀನು ಮತ್ತು ಸೇವಾ ಪಟ್ಟಿಗಳನ್ನು ಪ್ರೊಫೈಲ್ ಮತ್ತು ಪಟ್ಟಿ ಪುಟಗಳಿಂದ ಯಾವಾಗ ಬೇಕಾದರೂ ತೆಗೆದುಹಾಕಬಹುದು.",
+  "privacyContactTitle": "ಸಂಪರ್ಕ",
+  "privacyContactBody": "ಪ್ರಾಜೆಕ್ಟ್ ಗೋಪ್ಯತೆಯ ಪ್ರಶ್ನೆಗಳನ್ನು VAgriConnect ತಂಡಕ್ಕೆ ಸಲ್ಲಿಸಬಹುದು. ಪ್ರಾಜೆಕ್ಟ್ ಸಹಾಯಕರ ಸಂಪರ್ಕ ಮಾಹಿತಿ ನಿಮ್ಮ ಗ್ರಾಮದ ಪ್ರಾಜೆಕ್ಟ್ ಫಲಕದಲ್ಲಿ ಪ್ರಕಟಿಸಲಾಗಿರುತ್ತದೆ.",
+  "termsScopeTitle": "ಈ ಅಪ್ಲಿಕೇಶನ್ ಏನು",
+  "termsScopeBody": "VAgriConnect ರೈತರಿಗೆ ಪೂರೈಕೆದಾರರ ಯಂತ್ರ ಮತ್ತು ಕೆಲಸಗಾರರ ಸೇವೆಯನ್ನು ಹುಡುಕಲು, ಸದ್ಯದ ಅಂದಾಜು ನೋಡಲು ಮತ್ತು ಕೆಲಸದ ದಿನ ಬುಕ್ ಮಾಡಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ. ಕಾರ್ಯ ನಡೆಸುವ ಜವಾಬ್ದಾರಿ ಅದನ್ನು ಒದಗಿಸುವ ಪೂರೈಕೆದಾರರದ್ದು.",
+  "termsRatesTitle": "ಅಂದಾಜು ಮತ್ತು ದರಗಳು",
+  "termsRatesBody": "ಪ್ರತಿ ಬುಕಿಂಗ್‌ನ ಅಂದಾಜು ಪಟ್ಟಿಯಲ್ಲಿನ ದರ, ಪ್ರಯಾಣ ವಿಧಿಸುವ ಶುಲ್ಕ ಮತ್ತು ಜಿಲ್ಲೆಯ ಸಾಮಾನ್ಯ ದರಗಳ ಆಧಾರದ ಮೇಲೆ, ಕೇಂದ್ರ ಮೊತ್ತದ ಸುಮಾರು 10 ಪ್ರತಿಶತ ಕಡಿಮೆ ಅಥವಾ ಹೆಚ್ಚಿನ ವ್ಯಾಪ್ತಿಯಲ್ಲಿ ತೋರಿಸಲಾಗುತ್ತದೆ. ಜಮೀನಿನ ಸ್ಥಳ ಪರಿಸ್ಥಿತಿಗೆ ತಕ್ಕಂತೆ ಕೊನೆ ಮೊತ್ತ ಈ ವ್ಯಾಪ್ತಿಯಲ್ಲಿಯೇ ಬರುತ್ತದೆ.",
+  "termsPaymentTitle": "ಕೆಲಸ ಪ್ರಾರಂಭಕ್ಕೂ ಮೊದಲು ಪಾವತಿ",
+  "termsPaymentBody": "ದಿನ ಸ್ಥಿರಗೊಳ್ಳಲು ಮೊದಲು ಪಾವತಿ ಬೇಕು. ಪಾವತಿ ಯಶಸ್ವಿಯಾದ ಮೇಲೆ ವಿನಂತಿ ಪೂರೈಕೆದಾರರಿಗೆ ಬರುತ್ತದೆ. ಪೂರೈಕೆದಾರ ನಿರಾಕರಿಸಿದರೆ ಪಾವತಿಸಿದ ಹಣ ಸಂಪೂರ್ಣವಾಗಿ ಹಿಂತಿರುಗಿಸಲಾಗುತ್ತದೆ. ಈ ಆವೃತ್ತಿಯಲ್ಲಿ ಪಾವತಿ ಪರೀಕ್ಷಾ ಗೇಟ್‌ವೇ ಮೇಲೆ ನಡೆಯುತ್ತದೆ; ನಿಜವಾದ ಹಣ ಆಹರಿಸಲಾಗುವುದಿಲ್ಲ.",
+  "termsCancelTitle": "ರದ್ದತಿ ಮತ್ತು ಹಣ ಹಿಂತಿರುಗಿಸುವಿಕೆ",
+  "termsCancelBody": "ಪೂರೈಕೆದಾರ ಒಪ್ಪುವ ಮೊದಲೇ ರದ್ದು ಮಾಡಿದರೆ ಪೂರ್ಣ ಹಣ ಹಿಂತಿರುಗಿಸಲಾಗುತ್ತದೆ. ಒಪ್ಪಿದ ನಂತರ, ಕೆಲಸ ಪ್ರಾರಂಭಕ್ಕಿಂತ 24 ಗಂಟೆಗಳ ಮೊದಲು ರದ್ದು ಮಾಡಿದರೆ 80 ಪ್ರತಿಶತ, 24 ಗಂಟೆಗಳ ಒಳಗೆ ರದ್ದು ಮಾಡಿದರೆ 50 ಪ್ರತಿಶತ ಹಿಂತಿರುಗಿಸಲಾಗುತ್ತದೆ. ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಶುಲ್ಕ (ಗರಿಷ್ಠ ರೂ 20 ಅಥವಾ 2 ಪ್ರತಿಶತ) ಹಿಂತಿರುಗಿಸಲಾಗುವುದಿಲ್ಲ.",
+  "termsJobsTitle": "ಕಾರ್ಯ ಪೂರ್ಣತೆ",
+  "termsJobsBody": "ಪೂರೈಕೆದಾರ ಕೆಲಸ ಮುಗಿದಿದೆ ಎಂದು ಗುರುತಿಸಿದ ಮೇಲೆ ರೈತ ಪೂರ್ಣತೆಯನ್ನು ದೃಢೀಕರಿಸಬೇಕು. ಆ ದೃಢೀಕರಣದ ನಂತರವೇ ಪೂರೈಕೆದಾರರ ಆದಾಯ ಖರಾರಾಗುತ್ತದೆ. ಬುಕಿಂಗ್ ಪ್ರತಿಯೊಂದು ಹಂತದ ಸಮಯ ದಾಖಲಿಸಿ ಇಡಲಾಗುತ್ತದೆ.",
+  "termsRatingsTitle": "ರೇಟಿಂಗ್ ಮತ್ತು ವಿಮರ್ಶೆ",
+  "termsRatingsBody": "ಪೂರ್ಣಗೊಂಡ ಪ್ರತಿ ಬುಕಿಂಗ್‌ಗೆ ಒಂದು ಸಲ ಮಾತ್ರ ರೇಟಿಂಗ್ ಕೊಡಬಹುದು, ವಿಚಾರ ಹೇಳಬಹುದು. ವಿಮರ್ಶೆಗಳಲ್ಲಿ ನಡೆದ ಕಾರ್ಯದ ಅನುಭವವನ್ನೇ ಬರೆಯಿರಿ. ಸಂಬಂಧವಿಲ್ಲದ ಸೇವೆ ಜಾಹೀರಾತು ವಿಮರ್ಶೆಗಳನ್ನು ತೆಗೆದುಹಾಕಲಾಗುತ್ತದೆ; ಪೂರೈಕೆದಾರ ತಮ್ಮ ಪಟ್ಟಿಗೆ ವಿಮರ್ಶೆ ಬರೆಯಲಾಗದು.",
+  "termsConductTitle": "ಸರಿಯಾದ ಬಳಕೆ",
+  "termsConductBody": "ಅಸತ್ಯ ಮಾಹಿತಿ ಕೊಟ್ಟು ಬುಕ್ ಮಾಡುವುದು, ಕಾರಣವಿಲ್ಲದೆ ಪಾವತಿ ಆದ ಬುಕಿಂಗ್ ನಿರಾಕರಿಸುವುದು, ಪರೀಕ್ಷಾ ಪಾವತಿ ಪುಟ ದುರ್ಬಳಕೆ ಸಾಕಷ್ಟು ಮಾಡಬಾರದು. ಈ ನಿಯಮ ಭಂಗ ಮಾಡಿದ ಖಾತೆಗಳನ್ನು ಪ್ರಾಜೆಕ್ಟ್ ತಂಡ ನಿಲ್ಲಿಸಬಹುದು."
+}

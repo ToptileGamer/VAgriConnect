@@ -1,0 +1,551 @@
+{
+  "@@locale": "en",
+  "appName": "VAgriConnect",
+  "appTagline": "Tractors, machinery and farm labour, booked in a few taps",
+  "navHome": "Home",
+  "navSearch": "Search",
+  "navBookings": "Bookings",
+  "navJobs": "Jobs",
+  "navListings": "Listings",
+  "navProfile": "Profile",
+  "navNotifications": "Notifications",
+  "language": "Language",
+  "languageEn": "English",
+  "languageKn": "Kannada",
+  "cancel": "Cancel",
+  "back": "Back",
+  "done": "Done",
+  "retry": "Retry",
+  "confirm": "Confirm",
+  "close": "Close",
+  "reject": "Reject",
+  "accept": "Accept",
+  "view": "View",
+  "share": "Share",
+  "edit": "Edit",
+  "add": "Add",
+  "fullName": "Full name",
+  "phone": "Phone number",
+  "village": "Village",
+  "distance": "Distance",
+  "ratingLabel": "Rating",
+  "optional": "optional",
+  "loginTitle": "Sign in with your phone number",
+  "loginSubtitle": "We send a 6 digit code by SMS. No password needed.",
+  "loginPhoneHint": "10 digit mobile number",
+  "loginVerify": "Send code",
+  "loginInvalidPhone": "Enter a valid 10 digit mobile number.",
+  "otpTitle": "Enter the 6 digit code",
+  "otpSubtitle": "Sent by SMS to {phone}.",
+  "@otpSubtitle": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "otpVerify": "Verify and continue",
+  "otpInvalid": "Enter the 6 digit code from the SMS.",
+  "otpWrong": "The code is not correct. Check it and try again.",
+  "otpDemoNote": "Demo build: the code is {code}.",
+  "@otpDemoNote": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "otpResendIn": "Resend code in {seconds}s",
+  "@otpResendIn": {
+    "placeholders": {
+      "seconds": {
+        "type": "String"
+      }
+    }
+  },
+  "otpResend": "Resend code",
+  "rolePrompt": "You are new here. What do you do?",
+  "roleFarmerTitle": "I need work done",
+  "roleFarmerDesc": "Book tractors, machinery or labour for my farm.",
+  "roleProviderTitle": "I provide work",
+  "roleProviderDesc": "List my machinery or labour team and get jobs.",
+  "roleFarmer": "Farmer",
+  "roleProvider": "Provider",
+  "farmerNameTitle": "Set up your profile",
+  "farmerVillageHint": "Village or taluk",
+  "farmSection": "Your farms",
+  "farmAdd": "Add farm",
+  "farmName": "Farm name",
+  "farmAcreage": "Acreage",
+  "farmAcreageSuffix": "acres",
+  "farmPinNote": "Pin your farm on the map in a later update. For now set the village and acreage.",
+  "farmEdit": "Edit farm",
+  "farmSave": "Save farm",
+  "farmRemoveConfirm": "Remove this farm? Bookings that use it stay in your history.",
+  "provideNameTitle": "Set up your provider profile",
+  "setupFinish": "Start using VAgriConnect",
+  "homeGreeting": "Hello {name}",
+  "@homeGreeting": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "homeSearchHint": "What work do you need? Tractor, sprayer, labour...",
+  "homeCategories": "Services",
+  "homeActiveBookings": "Active bookings",
+  "homeNoActiveBookings": "No active bookings right now.",
+  "homeViewAll": "View all",
+  "homePilotNote": "Pilot: Tumakuru district, Karnataka.",
+  "catPloughing": "Ploughing",
+  "catTillage": "Tillage",
+  "catHarvesting": "Harvesting",
+  "catSpraying": "Spraying",
+  "catTransport": "Transport",
+  "catLabour": "Labour",
+  "catSowing": "Sowing",
+  "catIrrigation": "Irrigation",
+  "filterTitle": "Filters",
+  "filterType": "Type",
+  "typeMachinery": "Machinery",
+  "typeLabour": "Labour",
+  "filterMaxPrice": "Max price",
+  "filterMaxDistance": "Within",
+  "filterMinRating": "Min rating",
+  "filterAny": "Any",
+  "filterApply": "Apply filters",
+  "filterReset": "Reset",
+  "searchDate": "On date",
+  "searchResultsFor": "Results",
+  "searchNoResults": "No providers match. Try widening the filters or the date.",
+  "resultsCount": "{count} providers for {operation} near {village}",
+  "@resultsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "operation": {
+        "type": "String"
+      },
+      "village": {
+        "type": "String"
+      }
+    }
+  },
+  "sortRecommended": "Recommended",
+  "sortCheapest": "Lowest price",
+  "sortNearest": "Nearest",
+  "rankDistance": "{km} km away",
+  "@rankDistance": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      }
+    }
+  },
+  "rankReasonCheap": "price {pct} below average",
+  "@rankReasonCheap": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "rankReasonRate": "{rating} rating",
+  "@rankReasonRate": {
+    "placeholders": {
+      "rating": {
+        "type": "String"
+      }
+    }
+  },
+  "rankReasonClose": "very close to your farm",
+  "rankReasonJobs": "{count} jobs completed",
+  "@rankReasonJobs": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "badgeNew": "New",
+  "badgeVerified": "Verified",
+  "badgeHigherThanUsual": "Higher than usual",
+  "recommended": "Recommended",
+  "listingRatePerHour": "{rate} per hour",
+  "@listingRatePerHour": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "listingRatePerAcre": "{rate} per acre",
+  "@listingRatePerAcre": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "listingRatePerDay": "{rate} per day",
+  "@listingRatePerDay": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "listingOperatorIncluded": "Operator included",
+  "listingOperatorExcluded": "Operator not included",
+  "listingFuelIncluded": "Fuel included",
+  "listingFuelExcluded": "Fuel excluded",
+  "listingWorkers": "{count} workers",
+  "@listingWorkers": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "listingUnavailableDate": "Not available on this date",
+  "listingOutOfRadius": "Your farm is {km} km away. This provider covers only {radius} km.",
+  "@listingOutOfRadius": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      },
+      "radius": {
+        "type": "int"
+      }
+    }
+  },
+  "listingAbout": "Details",
+  "listingProvider": "Provider",
+  "listingReviews": "Reviews",
+  "listingNoReviews": "No reviews yet. Jobs completed by this provider appear here after farmers confirm completion.",
+  "listingEstimate": "Estimated cost",
+  "listingBook": "Book now",
+  "jobDetails": "Job details",
+  "detailModel": "Model",
+  "detailSkills": "Skills",
+  "detailServiceArea": "Service radius: {radius} km",
+  "@detailServiceArea": {
+    "placeholders": {
+      "radius": {
+        "type": "int"
+      }
+    }
+  },
+  "detailBase": "Based in {village}",
+  "@detailBase": {
+    "placeholders": {
+      "village": {
+        "type": "String"
+      }
+    }
+  },
+  "verifiedBooking": "Verified booking",
+  "estimateTitle": "Cost estimate",
+  "estimateBase": "Base charge ({qty} x {rate})",
+  "@estimateBase": {
+    "placeholders": {
+      "qty": {
+        "type": "String"
+      },
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "estimateTravel": "Travel charge ({km} km x {rate})",
+  "@estimateTravel": {
+    "placeholders": {
+      "km": {
+        "type": "String"
+      },
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "estimateOperator": "Operator charge",
+  "estimateFuel": "Fuel charge",
+  "estimatePlatform": "Platform fee",
+  "estimateRange": "{min} to {max}",
+  "@estimateRange": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "estimateRangeNote": "Final amount depends on field conditions. The range covers 10 percent on either side.",
+  "estimateTypical": "Typical local rate for {operation}: {min} to {max}",
+  "@estimateTypical": {
+    "placeholders": {
+      "operation": {
+        "type": "String"
+      },
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "bookingDate": "Job date",
+  "bookingStartTime": "Start time",
+  "bookingAcreage": "Area to cover",
+  "bookingDuration": "Duration",
+  "bookingDays": "Days",
+  "bookingHours": "Hours",
+  "bookingWorkersNeeded": "Workers needed",
+  "bookingOperation": "Operation",
+  "bookingSelectFarm": "Select farm",
+  "bookingNoFarm": "Add a farm first to book a service.",
+  "bookingAddFarm": "Add farm",
+  "bookingContinue": "Continue to payment",
+  "weatherTitle": "Weather on {date}",
+  "@weatherTitle": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "weatherOk": "Conditions look suitable for {operation}. You can book this date.",
+  "@weatherOk": {
+    "placeholders": {
+      "operation": {
+        "type": "String"
+      }
+    }
+  },
+  "weatherWarn": "Weather may not suit {operation} on this date.",
+  "@weatherWarn": {
+    "placeholders": {
+      "operation": {
+        "type": "String"
+      }
+    }
+  },
+  "weatherRain": "Rain chance {pct} percent",
+  "@weatherRain": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      }
+    }
+  },
+  "weatherWind": "Wind {kmh} km/h",
+  "@weatherWind": {
+    "placeholders": {
+      "kmh": {
+        "type": "String"
+      }
+    }
+  },
+  "weatherRainMm": "Rainfall {mm} mm",
+  "@weatherRainMm": {
+    "placeholders": {
+      "mm": {
+        "type": "String"
+      }
+    }
+  },
+  "weatherAltDates": "Better dates nearby",
+  "weatherAdviceNote": "Advice only. This uses rules set for this pilot. The final decision is yours.",
+  "weatherSource": "Forecast data: Open-Meteo. Rules: pilot defaults.",
+  "weatherUnavailable": "Forecast unavailable right now. Choose the date you prefer; you can still cancel later as per rules.",
+  "paymentTitle": "Pay with UPI",
+  "paymentAmount": "Amount to pay",
+  "paymentUpiSheet": "Choose a UPI app (test mode)",
+  "paymentGPay": "Google Pay",
+  "paymentPhonePe": "PhonePe",
+  "paymentAnyUpi": "Any UPI app",
+  "paymentTestNote": "Test mode. No real money moves. A failed payment leaves the booking unpaid, and you can retry.",
+  "paymentPayNow": "Pay {amount}",
+  "@paymentPayNow": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "waitingPayment": "Waiting for payment result...",
+  "simulateFailure": "Mark payment failed (for demo)",
+  "paymentSuccess": "Payment received",
+  "paymentFailed": "Payment failed or cancelled",
+  "paymentFailedDesc": "Your booking is still unpaid and not confirmed. You can retry the payment now.",
+  "paymentSuccessDesc": "Verified against the test gateway record. Your request is now with the provider.",
+  "receiptTitle": "Receipt",
+  "receiptBookingId": "Booking",
+  "receiptTxnId": "Transaction",
+  "receiptStatus": "Status",
+  "receiptPaymentTime": "Paid at",
+  "bookingsTitle": "My bookings",
+  "bookingsEmpty": "No bookings yet. Search for a service and make your first booking.",
+  "bookingsUpcoming": "Upcoming",
+  "bookingsHistory": "History",
+  "statePendingPayment": "Payment pending",
+  "stateAwaitingProvider": "Waiting for provider",
+  "stateAccepted": "Accepted",
+  "stateInProgress": "Work in progress",
+  "stateCompleted": "Completed",
+  "stateRejected": "Rejected",
+  "stateCancelled": "Cancelled",
+  "stateExpired": "Expired",
+  "stateDisputed": "Disputed",
+  "stateCreated": "Order created",
+  "statePaymentSuccess": "Payment verified",
+  "statePaymentFailed": "Payment failed",
+  "stateRefunded": "Refunded",
+  "stateRefundPending": "Refund processing",
+  "bookingDetailTitle": "Booking details",
+  "bookingSchedule": "Schedule",
+  "bookingFarm": "Farm",
+  "bookingProvider": "Provider",
+  "bookingTotal": "Total paid",
+  "bookingPayPending": "Complete payment",
+  "bookingCancel": "Cancel booking",
+  "bookingCancelConfirm": "Cancel this booking? Refund depends on timing: full before acceptance, 80 percent more than a day ahead, 50 percent within a day.",
+  "bookingCancelledRefund": "Refund of {amount} will be recorded.",
+  "@bookingCancelledRefund": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "timelineTitle": "Progress",
+  "confirmCompletion": "Confirm completion",
+  "rateTitle": "Rate this service",
+  "rateQuestion": "How was {provider}?",
+  "@rateQuestion": {
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
+  "rateCommentHint": "Say how the work went (optional)",
+  "rateSubmit": "Submit rating",
+  "rateOnceNote": "You can rate each completed booking once.",
+  "providerResponseTime": "Responds within 12 hours. Request auto expires after that.",
+  "providerDashboard": "Provider home",
+  "providerRequests": "Requests",
+  "providerScheduleEmpty": "No upcoming jobs. Listing availability stays under your control.",
+  "providerSchedule": "Schedule",
+  "providerEarnings": "Earnings",
+  "providerEarningsSettled": "Settled (simulated)",
+  "providerEarningsPending": "Pending settlement",
+  "providerJobsDone": "Jobs completed",
+  "providerAvgRating": "Average rating",
+  "providerListingSection": "Your listings",
+  "providerNoListings": "No listings yet. Add machinery or labour to start receiving requests.",
+  "listingCreate": "Add listing",
+  "listingEdit": "Edit listing",
+  "listingType": "Listing type",
+  "listingCategory": "Category",
+  "listingTitle": "Title",
+  "listingTitleHint": "For example: John Deere 5310 with rotavator",
+  "listingRate": "Rate",
+  "listingRateUnit": "Rate unit",
+  "unitHour": "per hour",
+  "unitAcre": "per acre",
+  "unitDay": "per day",
+  "listingOperator": "Operator included?",
+  "listingFuel": "Fuel included?",
+  "listingWorkersCount": "Number of workers",
+  "listingSkill": "Skills",
+  "listingSkillHint": "For example: weeding, harvesting, transplanting",
+  "listingTravelPerKm": "Travel charge per km",
+  "listingServiceRadius": "Service radius in km",
+  "listingActive": "Active",
+  "listingPaused": "Paused",
+  "listingAvailability": "Availability",
+  "availabilityNote": "Tap a date to block it. Booked dates are marked by the system.",
+  "listingSave": "Save listing",
+  "requestFrom": "Request from {name}",
+  "@requestFrom": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "requestAccept": "Accept job",
+  "requestReject": "Decline",
+  "markDone": "Mark work done",
+  "requestDeadline": "Farmer expects a response by {time}. Requests auto expire after 12 hours.",
+  "@requestDeadline": {"placeholders": {"time": {"type": "String"}}},
+  "providerWaitingConfirm": "Waiting for the farmer to confirm completion. Earnings settle after that.",
+  "requestRejectConfirm": "Decline this request? The farmer's payment is refunded in full.",
+  "requestDeclinedByProvider": "Declined by provider",
+  "notifTitle": "Notifications",
+  "notifEmpty": "Nothing yet. Booking and payment events appear here.",
+  "notifNewRequest": "New request: {title}",
+  "@notifNewRequest": {"placeholders": {"title": {"type": "String"}}},
+  "notifAccepted": "Booking accepted: {title}",
+  "@notifAccepted": {"placeholders": {"title": {"type": "String"}}},
+  "notifRejected": "Booking declined: {title}",
+  "@notifRejected": {"placeholders": {"title": {"type": "String"}}},
+  "notifPaymentSuccess": "Payment verified for {title}",
+  "@notifPaymentSuccess": {"placeholders": {"title": {"type": "String"}}},
+  "notifPaymentFailed": "Payment failed for {title}",
+  "@notifPaymentFailed": {"placeholders": {"title": {"type": "String"}}},
+  "notifRefund": "Refund recorded for {title}",
+  "@notifRefund": {"placeholders": {"title": {"type": "String"}}},
+  "notifCompleted": "Marked done: {title}",
+  "@notifCompleted": {"placeholders": {"title": {"type": "String"}}},
+  "profileTitle": "Profile",
+  "profileLogout": "Sign out",
+  "logoutConfirm": "Sign out of VAgriConnect on this device?",
+  "profileLanguage": "App language",
+  "profileLegal": "Legal",
+  "profilePrivacy": "Privacy policy",
+  "profileTerms": "Terms and conditions",
+  "profileVersion": "Version 0.1.0",
+  "privacyTitle": "Privacy policy",
+  "termsTitle": "Terms and conditions",
+  "errGeneric": "Something went wrong. Please try again.",
+  "errNetwork": "Network error. Check your connection and retry.",
+  "errOfflineWeather": "Showing pilot sample forecast instead of live data.",
+  "continueLabel": "Continue",
+  "nextLabel": "Next",
+  "deleteLabel": "Delete",
+  "saveLabel": "Save",
+  "notifMarkAllRead": "Mark all read",
+  "privacyCollectTitle": "What this app stores",
+  "privacyCollectBody": "VAgriConnect is a pilot app for Tumakuru district, Karnataka. In this build your name, phone number, role, language preference, farm details, bookings, payment records and listings are stored only on this device. Nothing is uploaded to a server.",
+  "privacyPaymentsTitle": "Bookings and payments",
+  "privacyPaymentsBody": "Bookings you create stay in the app. The UPI payment step is a simulated test gateway: no real money moves, no bank or UPI account is read, and no payment credentials are collected.",
+  "privacyWeatherTitle": "Weather data",
+  "privacyWeatherBody": "The work-day advice card fetches a public weather forecast from Open-Meteo for the farm location set in your profile. The request contains approximate village coordinates only. When the network is unavailable the app shows a clearly labelled sample forecast instead.",
+  "privacyPermissionsTitle": "Permissions",
+  "privacyPermissionsBody": "The pilot does not need device permissions. A later version may ask for coarse location to place your farm near your village, and for notification permission about booking updates. You will be asked consent before either permission is used.",
+  "privacyDeleteTitle": "Deletion and sign out",
+  "privacyDeleteBody": "Sign out keeps your data on the device so you can return without retyping details. Deleting the app storage removes every record locally. You can also remove farms and listings from the profile and listings screens at any time.",
+  "privacyContactTitle": "Contact",
+  "privacyContactBody": "Questions about privacy in the pilot can be sent to the VAgriConnect team. The contact details of the pilot facilitator are shared on the pilot notice board in your village.",
+  "termsScopeTitle": "What this app is",
+  "termsScopeBody": "VAgriConnect helps farmers find provider machinery and labour services, compare a fair estimate and book a work day. It is not the party that performs the work; that responsibility stays with the provider you book.",
+  "termsRatesTitle": "Estimates and rates",
+  "termsRatesBody": "Every booking shows an estimate range built from the listed rate, the travel charge and typical local reference rates for the district, shown in a band roughly 10 percent lower or higher than the central figure. Field conditions can move the final amount within that band.",
+  "termsPaymentTitle": "Payment before work starts",
+  "termsPaymentBody": "The day is confirmed by paying first. After a successful payment the request goes to the provider. If the provider declines, the paid amount is refunded in full. In this build payments run on a test gateway and no real money is taken.",
+  "termsCancelTitle": "Cancellations and refunds",
+  "termsCancelBody": "Cancelling before the provider accepts refunds the full amount. After acceptance, cancelling more than 24 hours before work starts refunds 80 percent; cancelling within 24 hours refunds 50 percent. The platform fee, Flat 20 rupees or 2 percent whichever is higher, is not refunded.",
+  "termsJobsTitle": "Completion of work",
+  "termsJobsBody": "The provider marks the work done, then the farmer confirms completion. Earnings for the provider settle only after that confirmation. Booking records keep the timestamps for each of these steps.",
+  "termsRatingsTitle": "Ratings and reviews",
+  "termsRatingsBody": "Each completed booking can be rated once, with an optional comment. Reviews should describe the work that actually happened. Reviews advertising unrelated services are removed, and providers cannot write reviews for their own listings.",
+  "termsConductTitle": "Fair use",
+  "termsConductBody": "Do not book with false details, reject paid bookings without cause or misuse the test payment sheet. The pilot team can suspend accounts that break these terms."
+}
